@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="pattern_parameters" label="Pattern Parameters" language="en" table="x_885217_pic_n_s_0_project">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>pattern_parameters</element>
+            <help/>
+            <hint/>
+            <label>Pattern Parameters</label>
+            <language>en</language>
+            <name>x_885217_pic_n_s_0_project</name>
+            <plural>Pattern Parameters</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>sable.vimes</sys_created_by>
+            <sys_created_on>2026-12-28 17:10:22</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Pattern Parameters</sys_name>
+            <sys_package display_value="Pic-n-Stitch" source="x_885217_pic_n_s_0">a0c90f29971d9b14d3efb73de053af8d</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Pic-n-Stitch">a0c90f29971d9b14d3efb73de053af8d</sys_scope>
+            <sys_update_name>sys_documentation_x_885217_pic_n_s_0_project_pattern_parameters_en</sys_update_name>
+            <sys_updated_by>sable.vimes</sys_updated_by>
+            <sys_updated_on>2026-12-28 17:10:22</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

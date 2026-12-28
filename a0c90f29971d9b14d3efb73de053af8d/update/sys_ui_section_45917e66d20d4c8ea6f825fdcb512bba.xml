@@ -1,0 +1,407 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="Project Details" section_id="45917e66d20d4c8ea6f825fdcb512bba" sys_domain="global" table="x_885217_pic_n_s_0_project" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.begin_split</element>
+            <position>0</position>
+            <sys_created_by>sable.vimes</sys_created_by>
+            <sys_created_on>2026-12-28 17:10:28</sys_created_on>
+            <sys_id>84e1fef996ea42e1b5c3eeecedca5592</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Project Details" display_value="Project Details" name="x_885217_pic_n_s_0_project" sys_domain="global" view="Default view">45917e66d20d4c8ea6f825fdcb512bba</sys_ui_section>
+            <sys_updated_by>sable.vimes</sys_updated_by>
+            <sys_updated_on>2026-12-28 17:10:28</sys_updated_on>
+            <sys_user/>
+            <type>.begin_split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>number</element>
+            <position>1</position>
+            <sys_created_by>sable.vimes</sys_created_by>
+            <sys_created_on>2026-12-28 17:10:28</sys_created_on>
+            <sys_id>28082ad5e3b2459e8ffeed43c8c50c71</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Project Details" display_value="Project Details" name="x_885217_pic_n_s_0_project" sys_domain="global" view="Default view">45917e66d20d4c8ea6f825fdcb512bba</sys_ui_section>
+            <sys_updated_by>sable.vimes</sys_updated_by>
+            <sys_updated_on>2026-12-28 17:10:28</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>2</position>
+            <sys_created_by>sable.vimes</sys_created_by>
+            <sys_created_on>2026-12-28 17:10:28</sys_created_on>
+            <sys_id>25cfd9909a544c5182ccd9130d3671ce</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Project Details" display_value="Project Details" name="x_885217_pic_n_s_0_project" sys_domain="global" view="Default view">45917e66d20d4c8ea6f825fdcb512bba</sys_ui_section>
+            <sys_updated_by>sable.vimes</sys_updated_by>
+            <sys_updated_on>2026-12-28 17:10:28</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>name</element>
+            <position>3</position>
+            <sys_created_by>sable.vimes</sys_created_by>
+            <sys_created_on>2026-12-28 17:10:28</sys_created_on>
+            <sys_id>c03940966285470d9f276374451d42e9</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Project Details" display_value="Project Details" name="x_885217_pic_n_s_0_project" sys_domain="global" view="Default view">45917e66d20d4c8ea6f825fdcb512bba</sys_ui_section>
+            <sys_updated_by>sable.vimes</sys_updated_by>
+            <sys_updated_on>2026-12-28 17:10:28</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.end_split</element>
+            <position>4</position>
+            <sys_created_by>sable.vimes</sys_created_by>
+            <sys_created_on>2026-12-28 17:10:28</sys_created_on>
+            <sys_id>a3c7ad91a8814c65a601ba74a8138864</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Project Details" display_value="Project Details" name="x_885217_pic_n_s_0_project" sys_domain="global" view="Default view">45917e66d20d4c8ea6f825fdcb512bba</sys_ui_section>
+            <sys_updated_by>sable.vimes</sys_updated_by>
+            <sys_updated_on>2026-12-28 17:10:28</sys_updated_on>
+            <sys_user/>
+            <type>.end_split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.begin_split</element>
+            <position>5</position>
+            <sys_created_by>sable.vimes</sys_created_by>
+            <sys_created_on>2026-12-28 17:10:28</sys_created_on>
+            <sys_id>52c39417d12540bfaf1e98db40442d16</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Project Details" display_value="Project Details" name="x_885217_pic_n_s_0_project" sys_domain="global" view="Default view">45917e66d20d4c8ea6f825fdcb512bba</sys_ui_section>
+            <sys_updated_by>sable.vimes</sys_updated_by>
+            <sys_updated_on>2026-12-28 17:10:28</sys_updated_on>
+            <sys_user/>
+            <type>.begin_split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>author</element>
+            <position>6</position>
+            <sys_created_by>sable.vimes</sys_created_by>
+            <sys_created_on>2026-12-28 17:10:28</sys_created_on>
+            <sys_id>ae04223ba1d94ad48cdfe53c0c0b4de5</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Project Details" display_value="Project Details" name="x_885217_pic_n_s_0_project" sys_domain="global" view="Default view">45917e66d20d4c8ea6f825fdcb512bba</sys_ui_section>
+            <sys_updated_by>sable.vimes</sys_updated_by>
+            <sys_updated_on>2026-12-28 17:10:28</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>7</position>
+            <sys_created_by>sable.vimes</sys_created_by>
+            <sys_created_on>2026-12-28 17:10:28</sys_created_on>
+            <sys_id>fe7fa548a1384e8ca42550ba0446a60d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Project Details" display_value="Project Details" name="x_885217_pic_n_s_0_project" sys_domain="global" view="Default view">45917e66d20d4c8ea6f825fdcb512bba</sys_ui_section>
+            <sys_updated_by>sable.vimes</sys_updated_by>
+            <sys_updated_on>2026-12-28 17:10:28</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>owner</element>
+            <position>8</position>
+            <sys_created_by>sable.vimes</sys_created_by>
+            <sys_created_on>2026-12-28 17:10:28</sys_created_on>
+            <sys_id>08edf103809d496ca491fd267d05b397</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Project Details" display_value="Project Details" name="x_885217_pic_n_s_0_project" sys_domain="global" view="Default view">45917e66d20d4c8ea6f825fdcb512bba</sys_ui_section>
+            <sys_updated_by>sable.vimes</sys_updated_by>
+            <sys_updated_on>2026-12-28 17:10:28</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.end_split</element>
+            <position>9</position>
+            <sys_created_by>sable.vimes</sys_created_by>
+            <sys_created_on>2026-12-28 17:10:28</sys_created_on>
+            <sys_id>81b673758a8c44cfb1543920ea847167</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Project Details" display_value="Project Details" name="x_885217_pic_n_s_0_project" sys_domain="global" view="Default view">45917e66d20d4c8ea6f825fdcb512bba</sys_ui_section>
+            <sys_updated_by>sable.vimes</sys_updated_by>
+            <sys_updated_on>2026-12-28 17:10:28</sys_updated_on>
+            <sys_user/>
+            <type>.end_split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>description</element>
+            <position>10</position>
+            <sys_created_by>sable.vimes</sys_created_by>
+            <sys_created_on>2026-12-28 17:10:28</sys_created_on>
+            <sys_id>c4223379f41144cc808e5986f4894c7e</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Project Details" display_value="Project Details" name="x_885217_pic_n_s_0_project" sys_domain="global" view="Default view">45917e66d20d4c8ea6f825fdcb512bba</sys_ui_section>
+            <sys_updated_by>sable.vimes</sys_updated_by>
+            <sys_updated_on>2026-12-28 17:10:28</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.begin_split</element>
+            <position>11</position>
+            <sys_created_by>sable.vimes</sys_created_by>
+            <sys_created_on>2026-12-28 17:10:28</sys_created_on>
+            <sys_id>5fec48223ce440c4a9ec915d5fb09059</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Project Details" display_value="Project Details" name="x_885217_pic_n_s_0_project" sys_domain="global" view="Default view">45917e66d20d4c8ea6f825fdcb512bba</sys_ui_section>
+            <sys_updated_by>sable.vimes</sys_updated_by>
+            <sys_updated_on>2026-12-28 17:10:28</sys_updated_on>
+            <sys_user/>
+            <type>.begin_split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>stage</element>
+            <position>12</position>
+            <sys_created_by>sable.vimes</sys_created_by>
+            <sys_created_on>2026-12-28 17:10:28</sys_created_on>
+            <sys_id>b8d74d74f63f4326a470967f27369dd2</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Project Details" display_value="Project Details" name="x_885217_pic_n_s_0_project" sys_domain="global" view="Default view">45917e66d20d4c8ea6f825fdcb512bba</sys_ui_section>
+            <sys_updated_by>sable.vimes</sys_updated_by>
+            <sys_updated_on>2026-12-28 17:10:28</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>13</position>
+            <sys_created_by>sable.vimes</sys_created_by>
+            <sys_created_on>2026-12-28 17:10:28</sys_created_on>
+            <sys_id>578d18687d6c445e9a9dbfe766c09521</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Project Details" display_value="Project Details" name="x_885217_pic_n_s_0_project" sys_domain="global" view="Default view">45917e66d20d4c8ea6f825fdcb512bba</sys_ui_section>
+            <sys_updated_by>sable.vimes</sys_updated_by>
+            <sys_updated_on>2026-12-28 17:10:28</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>shared</element>
+            <position>14</position>
+            <sys_created_by>sable.vimes</sys_created_by>
+            <sys_created_on>2026-12-28 17:10:28</sys_created_on>
+            <sys_id>0dad35ab17c94b4cbc4521ad6f655349</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Project Details" display_value="Project Details" name="x_885217_pic_n_s_0_project" sys_domain="global" view="Default view">45917e66d20d4c8ea6f825fdcb512bba</sys_ui_section>
+            <sys_updated_by>sable.vimes</sys_updated_by>
+            <sys_updated_on>2026-12-28 17:10:28</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.end_split</element>
+            <position>15</position>
+            <sys_created_by>sable.vimes</sys_created_by>
+            <sys_created_on>2026-12-28 17:10:28</sys_created_on>
+            <sys_id>69196fb469754345ab7f16e7dffda5a7</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Project Details" display_value="Project Details" name="x_885217_pic_n_s_0_project" sys_domain="global" view="Default view">45917e66d20d4c8ea6f825fdcb512bba</sys_ui_section>
+            <sys_updated_by>sable.vimes</sys_updated_by>
+            <sys_updated_on>2026-12-28 17:10:28</sys_updated_on>
+            <sys_user/>
+            <type>.end_split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.begin_split</element>
+            <position>16</position>
+            <sys_created_by>sable.vimes</sys_created_by>
+            <sys_created_on>2026-12-28 17:10:28</sys_created_on>
+            <sys_id>e96113da2972414597a559b48ea822dd</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Project Details" display_value="Project Details" name="x_885217_pic_n_s_0_project" sys_domain="global" view="Default view">45917e66d20d4c8ea6f825fdcb512bba</sys_ui_section>
+            <sys_updated_by>sable.vimes</sys_updated_by>
+            <sys_updated_on>2026-12-28 17:10:28</sys_updated_on>
+            <sys_user/>
+            <type>.begin_split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>fabric_type</element>
+            <position>17</position>
+            <sys_created_by>sable.vimes</sys_created_by>
+            <sys_created_on>2026-12-28 17:10:28</sys_created_on>
+            <sys_id>7399fa48b54f4e13b5bf4f19b82e385e</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Project Details" display_value="Project Details" name="x_885217_pic_n_s_0_project" sys_domain="global" view="Default view">45917e66d20d4c8ea6f825fdcb512bba</sys_ui_section>
+            <sys_updated_by>sable.vimes</sys_updated_by>
+            <sys_updated_on>2026-12-28 17:10:28</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>18</position>
+            <sys_created_by>sable.vimes</sys_created_by>
+            <sys_created_on>2026-12-28 17:10:28</sys_created_on>
+            <sys_id>8b6d83b0ee974ab2a75ea0aa0605e437</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Project Details" display_value="Project Details" name="x_885217_pic_n_s_0_project" sys_domain="global" view="Default view">45917e66d20d4c8ea6f825fdcb512bba</sys_ui_section>
+            <sys_updated_by>sable.vimes</sys_updated_by>
+            <sys_updated_on>2026-12-28 17:10:28</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>fabric_count</element>
+            <position>19</position>
+            <sys_created_by>sable.vimes</sys_created_by>
+            <sys_created_on>2026-12-28 17:10:28</sys_created_on>
+            <sys_id>82e13751f6b04549b9d2b87657fbb43f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Project Details" display_value="Project Details" name="x_885217_pic_n_s_0_project" sys_domain="global" view="Default view">45917e66d20d4c8ea6f825fdcb512bba</sys_ui_section>
+            <sys_updated_by>sable.vimes</sys_updated_by>
+            <sys_updated_on>2026-12-28 17:10:28</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.end_split</element>
+            <position>20</position>
+            <sys_created_by>sable.vimes</sys_created_by>
+            <sys_created_on>2026-12-28 17:10:28</sys_created_on>
+            <sys_id>5f04ce086e384354a8adb28078c3fe84</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Project Details" display_value="Project Details" name="x_885217_pic_n_s_0_project" sys_domain="global" view="Default view">45917e66d20d4c8ea6f825fdcb512bba</sys_ui_section>
+            <sys_updated_by>sable.vimes</sys_updated_by>
+            <sys_updated_on>2026-12-28 17:10:28</sys_updated_on>
+            <sys_user/>
+            <type>.end_split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.begin_split</element>
+            <position>21</position>
+            <sys_created_by>sable.vimes</sys_created_by>
+            <sys_created_on>2026-12-28 17:10:28</sys_created_on>
+            <sys_id>305a184f9e85449aaf107f3c9e78cbd8</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Project Details" display_value="Project Details" name="x_885217_pic_n_s_0_project" sys_domain="global" view="Default view">45917e66d20d4c8ea6f825fdcb512bba</sys_ui_section>
+            <sys_updated_by>sable.vimes</sys_updated_by>
+            <sys_updated_on>2026-12-28 17:10:28</sys_updated_on>
+            <sys_user/>
+            <type>.begin_split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>uploaded_image</element>
+            <position>22</position>
+            <sys_created_by>sable.vimes</sys_created_by>
+            <sys_created_on>2026-12-28 17:10:28</sys_created_on>
+            <sys_id>05677b2284f8438b94fd757a93f3af03</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Project Details" display_value="Project Details" name="x_885217_pic_n_s_0_project" sys_domain="global" view="Default view">45917e66d20d4c8ea6f825fdcb512bba</sys_ui_section>
+            <sys_updated_by>sable.vimes</sys_updated_by>
+            <sys_updated_on>2026-12-28 17:10:28</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>23</position>
+            <sys_created_by>sable.vimes</sys_created_by>
+            <sys_created_on>2026-12-28 17:10:28</sys_created_on>
+            <sys_id>78716b62a1654c4cab8aa7c7c853cc70</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Project Details" display_value="Project Details" name="x_885217_pic_n_s_0_project" sys_domain="global" view="Default view">45917e66d20d4c8ea6f825fdcb512bba</sys_ui_section>
+            <sys_updated_by>sable.vimes</sys_updated_by>
+            <sys_updated_on>2026-12-28 17:10:28</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>generated_pattern</element>
+            <position>24</position>
+            <sys_created_by>sable.vimes</sys_created_by>
+            <sys_created_on>2026-12-28 17:10:28</sys_created_on>
+            <sys_id>a1f12666b3f94768a6d0079a53d0f719</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Project Details" display_value="Project Details" name="x_885217_pic_n_s_0_project" sys_domain="global" view="Default view">45917e66d20d4c8ea6f825fdcb512bba</sys_ui_section>
+            <sys_updated_by>sable.vimes</sys_updated_by>
+            <sys_updated_on>2026-12-28 17:10:28</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.end_split</element>
+            <position>25</position>
+            <sys_created_by>sable.vimes</sys_created_by>
+            <sys_created_on>2026-12-28 17:10:28</sys_created_on>
+            <sys_id>6536dda3a49e4fefbc0366d128e9dd73</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Project Details" display_value="Project Details" name="x_885217_pic_n_s_0_project" sys_domain="global" view="Default view">45917e66d20d4c8ea6f825fdcb512bba</sys_ui_section>
+            <sys_updated_by>sable.vimes</sys_updated_by>
+            <sys_updated_on>2026-12-28 17:10:28</sys_updated_on>
+            <sys_user/>
+            <type>.end_split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>pattern_parameters</element>
+            <position>26</position>
+            <sys_created_by>sable.vimes</sys_created_by>
+            <sys_created_on>2026-12-28 17:10:28</sys_created_on>
+            <sys_id>44a5b7cd545d42718191a0b46abb2e61</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Project Details" display_value="Project Details" name="x_885217_pic_n_s_0_project" sys_domain="global" view="Default view">45917e66d20d4c8ea6f825fdcb512bba</sys_ui_section>
+            <sys_updated_by>sable.vimes</sys_updated_by>
+            <sys_updated_on>2026-12-28 17:10:28</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption>Project Details</caption>
+            <header>false</header>
+            <name>x_885217_pic_n_s_0_project</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>sable.vimes</sys_created_by>
+            <sys_created_on>2026-12-28 17:10:28</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>45917e66d20d4c8ea6f825fdcb512bba</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_885217_pic_n_s_0_project</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Pic-n-Stitch" source="x_885217_pic_n_s_0">a0c90f29971d9b14d3efb73de053af8d</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Pic-n-Stitch">a0c90f29971d9b14d3efb73de053af8d</sys_scope>
+            <sys_update_name>sys_ui_section_45917e66d20d4c8ea6f825fdcb512bba</sys_update_name>
+            <sys_updated_by>sable.vimes</sys_updated_by>
+            <sys_updated_on>2026-12-28 17:10:28</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>

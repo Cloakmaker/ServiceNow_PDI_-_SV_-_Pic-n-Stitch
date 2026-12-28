@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="989ee2d98e9446fda1ee2cbb0655a5e3" label="Project" name="x_885217_pic_n_s_0_project" type="collection">
+        <element label="Pattern Parameters" name="pattern_parameters" type="json"/>
+        <element label="Fabric Type" name="fabric_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Aida" sequence="1" value="aida"/>
+                <element inactive_on_update="false" label="Binca" sequence="2" value="binca"/>
+            </choice>
+        </element>
+        <element label="Uploaded Image" name="uploaded_image" reference="sys_attachment" type="reference"/>
+        <element label="Shared" name="shared" type="boolean"/>
+        <element label="Description" max_length="2000" name="description" type="string"/>
+        <element display="true" label="Name" max_length="120" name="name" type="string"/>
+        <element default="javascript:global.getNextObjNumberPadded();" label="Number" name="number" type="string"/>
+        <element default="javascript:gs.getUserID()" label="Author" name="author" reference="sys_user" type="reference"/>
+        <element default="javascript:gs.getUserID()" label="Owner" name="owner" reference="sys_user" type="reference"/>
+        <element dependent="fabric_type" label="Fabric Count" name="fabric_count" type="integer"/>
+        <element label="Generated Pattern" name="generated_pattern" reference="sys_attachment" type="reference"/>
+        <element default="new" label="Stage" name="stage" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Generated" sequence="3" value="generated"/>
+                <element inactive_on_update="false" label="Editing" sequence="2" value="editing"/>
+                <element inactive_on_update="false" label="New" sequence="1" value="new"/>
+            </choice>
+        </element>
+        <index name="index">
+            <element name="author"/>
+        </index>
+        <index name="index2">
+            <element name="generated_pattern"/>
+        </index>
+        <index name="index3">
+            <element name="owner"/>
+        </index>
+        <index name="index4">
+            <element name="uploaded_image"/>
+        </index>
+    </element>
+</database>
